@@ -4,3 +4,5 @@ Interested in Software Development, Machine Learning and Cyber Security
 Seeking internship/graduate oppertunities in Software development
 Skills:
 Programming: C#, SQL, JavaScript, HTML
+CV:
+https://github.com/Paulvz22/CV
